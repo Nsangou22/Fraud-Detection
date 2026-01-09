@@ -1,0 +1,3 @@
+Small Purchase ($50, Standard): Risk 2.08%
+Small Fraud Attempt ($20, Transfer, 3AM): Risk 2.39%
+Large Transfer ($500k): Risk 57.87%

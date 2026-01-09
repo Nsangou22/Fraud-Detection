@@ -1,0 +1,3 @@
+Safe: $25 Payment Day (W=0.0) -> Risk 2.18%
+Fraud: $20 Transfer Night (W=1.0) -> Risk 80.56%
+Fraud: $500k Transfer Day (W=1.0) -> Risk 57.87%

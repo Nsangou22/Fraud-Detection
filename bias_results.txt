@@ -1,0 +1,2 @@
+Min Weight 0.8: Risk 27.29%
+Min Weight 1.0: Risk 78.81%

@@ -1,0 +1,8 @@
+Weight 0.2: Low ($25) -> 3.25%
+Weight 0.2: High ($500k) -> 3.46%
+Weight 0.4: Low ($25) -> 12.23%
+Weight 0.4: High ($500k) -> 5.39%
+Weight 0.6: Low ($25) -> 18.57%
+Weight 0.6: High ($500k) -> 5.41%
+Weight 0.8: Low ($25) -> 39.43%
+Weight 0.8: High ($500k) -> 13.06%

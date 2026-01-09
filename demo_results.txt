@@ -1,0 +1,18 @@
+--- Fraud Detection Model Demo ---
+
+Models loaded.
+
+CASE 1: Low Risk (Small Amount, Day Time, Payment)
+  Input: $25.0 at Hour 14
+  Random Forest Fraud Probability: 70.99%
+  XGBoost Fraud Probability:       86.64%
+  > Combined Risk Score:           78.81%
+  > Prediction:                    FRAUD
+--------------------------------------------------
+CASE 2: High Risk (Large Amount, Late Night, Transfer)
+  Input: $50000.0 at Hour 3
+  Random Forest Fraud Probability: 73.60%
+  XGBoost Fraud Probability:       89.58%
+  > Combined Risk Score:           81.59%
+  > Prediction:                    FRAUD
+--------------------------------------------------
