@@ -53,6 +53,12 @@ cd <repo-name>
 pip install pandas numpy matplotlib seaborn scikit-learn xgboost pyqt5 joblib
 ```
 
+### 3. Download Data
+The `creditcard.csv` file exceeds GitHub's file size limits and is not included in this repository.
+1.  Download the dataset from Kaggle: [Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud).
+2.  Unzip the file and place `creditcard.csv` inside the `Data/` folder.
+
+
 ## 🖥️ Usage
 
 ### 🔬 Research & Analysis
